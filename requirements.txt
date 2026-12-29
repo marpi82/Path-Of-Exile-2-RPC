@@ -1,2 +1,2 @@
-psutil
-pypresence
+psutil>=5.9.0,<8
+pypresence==4.6.2
